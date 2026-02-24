@@ -1,0 +1,4 @@
+scrapling==0.2.99
+camoufox[geoip]>=0.4.11
+python-dotenv
+stem
